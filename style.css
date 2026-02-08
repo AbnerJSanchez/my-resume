@@ -1,0 +1,56 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden; /* Stops the page from scrolling */
+    background-color: black;
+    font-family: 'Press Start 2P', cursive;
+}
+
+.game-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: url('hero.png') no-repeat center center;
+    background-size: contain; /* Keeps the whole image visible */
+}
+
+/* Base style for all buttons */
+.btn {
+    position: absolute;
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.1s;
+}
+
+.btn:hover {
+    transform: scale(1.1); /* Makes it pop when you hover */
+    filter: brightness(1.2);
+}
+
+/* Positioning the buttons over the image labels */
+/* Adjust 'top' and 'left' percentages if they don't line up perfectly */
+.btn-skills {
+    top: 75%;
+    left: 23%;
+    width: 120px;
+    height: 35px;
+}
+
+.btn-projects {
+    top: 81%;
+    left: 23%;
+    width: 120px;
+    height: 35px;
+}
+
+.btn-start {
+    top: 79%;
+    left: 72%;
+    width: 100px;
+    height: 60px;
+}
